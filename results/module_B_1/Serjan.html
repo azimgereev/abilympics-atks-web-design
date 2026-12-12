@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="АТКС ҚДМ Еріктілері — Ақтау технологиялық қызмет көрсету колледжінің студенттік волонтерлік клубы." />
+  <title>АТКС ҚДМ Еріктілері</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <img src="images/logo.png" alt="АТКС ҚДМ Еріктілері логотипі" class="logo__img" />
+        <span class="logo__text">АТКС ҚДМ Еріктілері</span>
+      </a>
+
+      <button type="button" class="burger" id="burgerBtn" aria-label="Мәзірді ашу">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="navMenu">
+        <ul class="nav__list">
+          <li><a href="#hero" class="nav__link">Басты</a></li>
+          <li><a href="#about" class="nav__link">Клуб туралы</a></li>
+          <li><a href="#events" class="nav__link">Іс-шаралар</a></li>
+          <li><a href="#register" class="nav__link">Тіркелу</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title">АТКС ҚДМ Еріктілері – Мейірімді жүректер жарқын болашақ!</h1>
+          <p class="hero__desc">
+            Ақтау технологиялық қызмет көрсету колледжінің студенттік еріктілер клубы. Бізбен бірге жақсылық жасап, қоғамға өз үлесіңізді қосыңыз!
+          </p>
+          <button type="button" class="btn btn--primary" id="openModalBtn">Клубқа қосылу</button>
+        </div>
+        <div class="hero__media">
+          <img src="images/hero.jpg" alt="АТКС ҚДМ Еріктілері тобы" class="hero__img" />
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">Клуб туралы</h2>
+        <div class="about__top">
+          <div class="about__text-block">
+            <p class="about__text">
+              АТКС ҚДМ Еріктілері — әртүрлі әлеуметтік іс-шараларды ұйымдастыратын, қоғамға пайдасын тигізетін белсенді жастар тобы. Біз қайырымдылық акцияларын, экологиялық сенбіліктерді және колледж іс-шараларын өткіземіз.
+            </p>
+          </div>
+          <div class="about__media">
+            <img src="images/about.jpg" alt="Еріктілер колледж алдында" class="about__img" />
+          </div>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <h3 class="card__title">Қайырымдылық</h3>
+            <p class="card__text">Қамқорлықты қажет ететін жандарға және ардагерлерге тұрақты көмек көрсету.</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Экология</h3>
+            <p class="card__text">Каспий жағалауы мен қала аумағын тазарту бойынша сенбіліктер ұйымдастыру.</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Белсенді жастар</h3>
+            <p class="card__text">Жаңа достар тауып, көшбасшылық пен командалық жұмыс дағдыларын дамыту.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="events" class="events">
+      <div class="container">
+        <h2 class="section-title">Іс-шаралар</h2>
+        <div class="slider" id="eventsSlider">
+          <div class="slider__track" id="sliderTrack">
+            <div class="slide">
+              <img src="images/event1.jpg" alt="Қайырымдылық акциясы" class="slide__img" />
+              <div class="slide__info">
+                <h3 class="slide__title">Қайырымдылық іс-шаралары</h3>
+                <p class="slide__date">15 сәуір 2026</p>
+              </div>
+            </div>
+            <div class="slide">
+              <img src="images/event2.jpg" alt="Каспий жағалауын тазарту" class="slide__img" />
+              <div class="slide__info">
+                <h3 class="slide__title">Каспий жағалауын тазарту сенбілігі</h3>
+                <p class="slide__date">22 сәуір 2026</p>
+              </div>
+            </div>
+            <div class="slide">
+              <img src="images/event3.jpg" alt="Студенттік форум" class="slide__img" />
+              <div class="slide__info">
+                <h3 class="slide__title">Жас еріктілер форумы</h3>
+                <p class="slide__date">5 мамыр 2026</p>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="slider__btn slider__btn--prev" id="prevSlide" aria-label="Алдыңғы слайд">❮</button>
+          <button type="button" class="slider__btn slider__btn--next" id="nextSlide" aria-label="Келесі слайд">❯</button>
+
+          <div class="slider__dots" id="sliderDots">
+            <button type="button" class="dot active" data-index="0" aria-label="1-слайд"></button>
+            <button type="button" class="dot" data-index="1" aria-label="2-слайд"></button>
+            <button type="button" class="dot" data-index="2" aria-label="3-слайд"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="register" class="register">
+      <div class="container">
+        <h2 class="section-title">Тіркелу формасы</h2>
+        <form id="registerForm" class="form" novalidate>
+          <div class="form__group">
+            <label for="fullName" class="form__label">Аты-жөні *</label>
+            <input type="text" id="fullName" name="fullName" class="form__input" placeholder="Мысалы: Асқар Нұрланов" required />
+            <span class="form__error" id="fullNameError"></span>
+          </div>
+
+          <div class="form__group">
+            <label for="email" class="form__label">Электрондық пошта *</label>
+            <input type="email" id="email" name="email" class="form__input" placeholder="name@mail.kz" required />
+            <span class="form__error" id="emailError"></span>
+          </div>
+
+          <div class="form__group">
+            <label for="phone" class="form__label">Телефон *</label>
+            <input type="tel" id="phone" name="phone" class="form__input" placeholder="+7 700 123 45 67" required />
+            <span class="form__error" id="phoneError"></span>
+          </div>
+
+          <div class="form__group">
+            <label for="group" class="form__label">Топ / курс</label>
+            <input type="text" id="group" name="group" class="form__input" placeholder="Мысалы: ИС-21, 2-курс" />
+          </div>
+
+          <div class="form__group">
+            <label for="direction" class="form__label">Қызмет бағыты</label>
+            <select id="direction" name="direction" class="form__input">
+              <option value="charity">Қайырымдылық</option>
+              <option value="ecology">Экология</option>
+              <option value="events">Қалалық және колледж іс-шаралары</option>
+            </select>
+          </div>
+
+          <div class="form__group form__group--checkbox">
+            <label class="checkbox-label">
+              <input type="checkbox" id="consent" name="consent" required />
+              <span>Дербес деректерді өңдеуге келісім беремін *</span>
+            </label>
+            <span class="form__error" id="consentError"></span>
+          </div>
+
+          <button type="submit" class="btn btn--primary">Тіркелу</button>
+          <p class="form__success" id="formSuccess"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__contacts">
+        <p>Мекенжай: Ақтау қ., 14 шағын аудан, АТКС колледжі</p>
+        <p>Телефон: +7 (7292) 00-00-00 | Email: info@atks-volunteers.kz</p>
+      </div>
+      <div class="footer__socials">
+        <a href="#" class="social-link" aria-label="Instagram">Instagram</a>
+        <a href="#" class="social-link" aria-label="Telegram">Telegram</a>
+      </div>
+      <p class="footer__copy">© 2026 ATKS КДМ Еріктілері</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="joinModal" aria-hidden="true">
+    <div class="modal__overlay" id="modalOverlay"></div>
+    <div class="modal__content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal__close" id="closeModalBtn" aria-label="Жабу">×</button>
+      <h2 id="modalTitle" class="modal__title">Клубқа қосылу</h2>
+      <p class="modal__text">
+        «АТКС ҚДМ Еріктілері» қатарына қосылу үшін төмендегі тіркелу формасын толтырыңыз немесе колледждің жастар ісі жөніндегі комитетіне хабарласыңыз.
+      </p>
+      <a href="#register" class="btn btn--primary" id="modalGoRegister">Формаға өту</a>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
